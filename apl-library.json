@@ -1,0 +1,20 @@
+{
+  "name": "snapshottest",
+  "package": "snapshottest",
+  "version": "1.0.0",
+  "title": "مكتبة snapshottest — مكتبة snapshottest للغة APL للغة APL",
+  "description": "مكتبة snapshottest للغة APL. كلمات عربية للغة APL تلف حزمة snapshottest.",
+  "entry": "snapshottest_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snapshottest"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snapshottest"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snapshottest"
+}
